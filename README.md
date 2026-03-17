@@ -47,7 +47,7 @@ A maior prova de que o código é bom é a sua capacidade de ser reutilizado em 
 
 ---
 
-## 📊 Síntese de Componentes
+## Síntese de Componentes
 
 | Módulo | Responsabilidade | Reutilizável? |
 | :--- | :--- | :--- |
